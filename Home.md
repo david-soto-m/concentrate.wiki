@@ -5,5 +5,5 @@
 <h1>Requirements</h1>
 <p>To run it you need a linux SO. It has run as correctly as it can in a ubuntu 18.04</p>
 <h1>Running it</h1>
-<p>To compile it you may run in your terminal ./compile_proyect. Eventually I will add a makefile, when I learn<p>
+<p>To compile it you may run in your terminal ./compile_proyect. Eventually I will add a makefile, when I learn</p>
 <p>I would run ./concentrate -h until a help appears. </p>
