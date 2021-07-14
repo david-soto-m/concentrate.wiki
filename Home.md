@@ -9,7 +9,7 @@ It's rubbish in so many levels it would be better to despair rather than fix it.
 
 # Requirements
 
-To run it you need a Linux OS. The program needs some POSIX functions and makes a bunch of system calls. It has run as correctly as it can in Ubuntu 18.04, 20.04, 20.10 and 21.04 and, as it stands it is only checked in 21.04, but I am planning on making some tests in older stuff and in other OSes.
+To run it you need a Linux OS. The program needs some POSIX functions and makes a bunch of system calls. I am planning on making some tests in older stuff and in other OSes.
 
 The targes would be:
 - [ ] Open Suse Leap 15.3
