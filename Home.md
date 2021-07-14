@@ -1,7 +1,7 @@
 # Intro/Warning
 
-Welcome to the concentrate wiki! 
-: the wiki about that hellish amount of bad code you just downloaded.
+Welcome to the concentrate wiki!
+The wiki about that hellish amount of bad code you just downloaded.
 
 Trying to use this program is quite probably going to end your will to live. The only good part about it is that if you die you may be as memefied as Padmé.
 
