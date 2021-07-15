@@ -5,7 +5,7 @@ The wiki about that hellish amount of bad code you just got your hands on.[^1]
 
 It's rubbish in so many levels it would be better to despair rather than fix it. It may even compile on your machine. I wouldn't run it if it ever compiled
 
-[^1]: Previously there was an insensitive suicide joke here. I apologize for it. If you are struggling with suicidal thoughts you may need to [get](https://ibpf.org/resource/list-of-international-suicide-hotlines/) [help](http://www.suicide.org/international-suicide-hotlines.html).
+[^1]: Previously there was an insensitive suicide joke here. I apologize for it. If you are struggling with suicidal thoughts you may need to [get](https://ibpf.org/resource/list-of-international-suicide-hotlines/) [help](http://www.suicide.org/international-suicide-hotlines.html). Please do get it.
 
 # Requirements
 
